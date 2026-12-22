@@ -1,0 +1,21 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Das Gerät ist bereits eingerichtet",
+            "already_in_progress": "Die Einrichtung läuft bereits"
+        },
+        "error": {
+            "connection_error": "Verbindung fehlgeschlagen"
+        },
+        "flow_title": "Pylontech BMS",
+        "step": {
+            "user": {
+                "data": {
+                    "host": "IP-Adresse",
+                    "port": "Port"
+                },
+                "description": "Mit Pylontech BMS verbinden"
+            }
+        }
+    }
+}
